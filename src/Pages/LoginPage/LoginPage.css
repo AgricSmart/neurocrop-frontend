@@ -1,0 +1,285 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw; 
+  overflow: hidden; 
+  
+}
+.or-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 23px 0;
+  color: #888;
+}
+.google-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+  color: black;
+  font-weight: lighter;
+}
+.google-login:hover {
+  background-color: #f5f5f5;
+}
+
+.google-login img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.or-divider::before,
+.or-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: #ccc;
+  margin: 0 10px;
+}
+.signin-section {
+  flex: 0 0 30%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  z-index: 10;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1), 
+  0 6px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+}
+
+.signin-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  /* font-weight: bold; */
+  margin-top: 15px;
+}
+
+input {
+  padding: 12px;
+  margin-top: 5px;
+  border: 0.1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+  color: black;
+  width: 100%;
+  box-sizing: border-box;
+  font-weight: lighter;
+  
+}
+
+.sign-in-btn {
+  background: green;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.sign-in-btn:hover {
+  background: darkgreen;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.signup-link {
+  color: blue;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  color: darkblue;
+  text-decoration: underline;
+}
+
+.image2-container {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 70%; 
+  position: relative;
+}
+
+.side-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  align-items: center;
+  justify-content: center;
+}
+.forgot-password {
+  text-align: right;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.forgot-password a {
+  color: blue;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  color: darkblue;
+  text-decoration: underline;
+}
+.typing-animation {
+  margin-bottom: 30px;
+  position: relative;
+  min-height: 60px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #000000;
+  text-align: center;
+  font-weight: 200;
+  font-family:sans-serif;
+  margin-top: 0px;
+}
+.company-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: x-small;
+  
+}
+
+.company-logo {
+  height: 40px;
+  width: auto;
+  margin-right: 1px;
+}
+
+.company-header h2 {
+  margin: 0;
+  font-weight: bolder;
+  color: black;
+}
+.password-input-container {
+  position: relative;
+  margin-top: 5px;
+}
+
+.password-input-container input {
+  padding-right: 40px;
+  margin-top: 0;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle:hover {
+  color: #333;
+}
+.error-message {
+  background-color: #ffebee;
+  color: #d32f2f;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+.success-message {
+  background-color: #ffebee;
+  color: rgb(40, 240, 90);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Responsive Breakpoints */
+@media screen and (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .signin-section {
+    flex: none;
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .image2-container {
+    width: 100%;
+    height: 300px;
+  }
+}
+/* Add these styles to your LoginPage.css file */
+
+/* Increase spacing between form inputs */
+form input {
+  margin-bottom: 15px;  /* Add bottom margin to all inputs */
+}
+
+/* Adjust password container positioning to account for the new spacing */
+.password-input-container {
+  position: relative;
+  margin-top: 5px;
+  margin-bottom: 15px;  /* Match the spacing of regular inputs */
+}
+
+/* Remove bottom margin from the password input itself since the container handles spacing */
+.password-input-container input {
+  margin-bottom: 0;
+}
+
+/* Additional optional improvement: add space above email input too */
+form label + input:first-of-type {
+  margin-top: 10px;
+}
